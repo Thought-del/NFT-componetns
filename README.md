@@ -1,55 +1,54 @@
-```markdown
 # 🖼️ NFT Preview Card Component
 
 ![Preview](design/preview.jpg)
 
-Адаптивный компонент карточки для предпросмотра NFT.  
-Проект для отработки **CSS-эффектов**, **адаптивной верстки** и **микроанимаций**.
+A responsive NFT preview card component.  
+This project was built to practice **CSS effects**, **responsive design**, and **micro-interactions**.
 
-[🔗 Демо]() | [📄 Frontend Mentor](https://www.frontendmentor.io/challenges/nft-preview-card-component-SbdUL_w0U)
-
----
-
-## ✨ Возможности
-
-- ✅ **Адаптивный дизайн** — mobile-first, резиновая верстка
-- ✅ **Эффект при наведении** — появление иконки просмотра, голубой оверлей
-- ✅ **Тени и глубина** — мягкие тени для карточки
-- ✅ **Чистая типографика** — шрифт Outfit (300, 400, 600)
-- ✅ **Доступность** — семантическая разметка, alt-тексты
-- ✅ **CSS-переменные** — легкая кастомизация цветов
+[🔗 Live Demo](https://thought-del.github.io/NFT-componetns/) | [📄 Frontend Mentor Challenge](https://www.frontendmentor.io/challenges/nft-preview-card-component-SbdUL_w0U)
 
 ---
 
-## 🛠 Технологии
+## ✨ Features
 
-| Технология | Назначение |
-|------------|------------|
-| **HTML5** | Семантическая разметка |
-| **CSS3** | Flexbox, переменные, псевдоэлементы, transition |
-| **Google Fonts** | Шрифт Outfit (300, 400, 600) |
+- ✅ **Responsive design** — mobile-first approach with fluid layout
+- ✅ **Hover effect** — view icon appears with cyan overlay
+- ✅ **Depth and shadows** — soft shadows for card elevation
+- ✅ **Clean typography** — Outfit font (300, 400, 600)
+- ✅ **Accessibility** — semantic HTML, descriptive alt texts
+- ✅ **CSS variables** — easy color customization
 
 ---
 
-## 🧩 Структура проекта
+## 🛠 Technologies
+
+| Technology | Purpose |
+|------------|---------|
+| **HTML5** | Semantic markup |
+| **CSS3** | Flexbox, variables, pseudo-elements, transitions |
+| **Google Fonts** | Outfit (300, 400, 600) |
+
+---
+
+## 🧩 Project Structure
 
 ```
 nft-preview-card/
 ├── index.html
 ├── css/
-│   ├── main.css              # Сборщик стилей
-│   ├── variables.css         # Цвета, шрифты, отступы
-│   ├── reset.css             # Сброс стилей
-│   ├── layout.css            # Сетка, контейнеры
+│   ├── main.css              # Main stylesheet
+│   ├── variables.css         # Colors, fonts, spacing
+│   ├── reset.css             # CSS reset
+│   ├── layout.css            # Grid, containers
 │   └── components/
-│       └── card.css          # Стили карточки
-├── images/                    # Картинки, иконки
+│       └── card.css          # Card styles
+├── images/                   # Images, icons
 └── README.md
 ```
 
 ---
 
-## 🎨 Цветовая схема
+## 🎨 Color Scheme
 
 ```css
 --color-soft-blue: hsl(215, 51%, 70%);
@@ -62,14 +61,22 @@ nft-preview-card/
 
 ---
 
-## 🧠 Ключевые CSS-фишки
+## 🧠 Key CSS Techniques
 
-### Эффект при наведении:
+### Hover Effect:
 ```css
 .image-container {
     position: relative;
     border-radius: var(--border-radius-lg);
     overflow: hidden;
+    cursor: pointer;
+}
+
+.image-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
 }
 
 .image-container:hover img {
@@ -98,33 +105,118 @@ nft-preview-card/
     width: 48px;
     height: 48px;
 }
+```
+
+### Ethereum Icon with Text:
+```css
+.ethereum-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.price {
+    color: var(--color-cyan);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.time-left {
+    color: var(--color-soft-blue);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+```
+
+### Author Section:
+```css
+.author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid var(--color-dark-blue-line);
+    padding-top: 1rem;
+}
+
+.author img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--color-white);
+}
+
+.author-name {
+    color: var(--color-white);
+    font-weight: 300;
+}
+
+.author-name span {
+    color: var(--color-soft-blue);
+}
+```
 
 ---
 
-## 📱 Адаптивность
+## 📱 Responsive Design
 
-| Устройство | Ширина | Особенности |
-|------------|--------|-------------|
-| Mobile | < 48em | Карточка на всю ширину с отступами |
-| Desktop | ≥ 48em | Центрированная карточка фиксированной ширины |
+| Device | Width | Layout |
+|--------|-------|--------|
+| Mobile | < 48em | Full-width card with side padding |
+| Desktop | ≥ 48em | Centered card with fixed width (350px) |
 
 ---
 
-## 🧪 Тестирование
+## 🧪 Testing
 
 - [x] Chrome, Firefox, Safari
-- [x] Мобильные устройства
-- [x] Hover-эффекты на десктопе
-- [x] Адаптивность
+- [x] Mobile devices
+- [x] Hover effects on desktop
+- [x] Responsive layout
+- [x] Touch interactions on mobile
 
 ---
 
-## 💬 Контакты
+## 🔍 Key Implementation Details
+
+### Font Import
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+```
+
+### Card Container
+```css
+.card {
+    max-width: 350px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: var(--color-dark-blue-card);
+    border-radius: 1rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+}
+```
+
+---
+
+## 💡 Lessons Learned
+
+- **Overlay positioning** — using relative/absolute with nested elements
+- **Smooth transitions** — `opacity` for fade effects
+- **Color contrast** — ensuring text meets accessibility standards
+- **Mobile-first approach** — starting with small screens and scaling up
+
+---
+
+## 💬 Contact
 
 - GitHub: [@Thought-del](https://github.com/Thought-del)
 - Frontend Mentor: [@Thought-del](https://www.frontendmentor.io/profile/Thought-del)
 
 ---
 
-**⭐ Если проект понравился — поставь звезду!**
-```
+**⭐ If you like this project — please give it a star!**
