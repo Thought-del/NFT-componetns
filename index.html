@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- meta tags for SEO -->
+  <title>NFT Component | Frontend Mentor</title>
+  <meta name="description" content="NFT preview card component for Equilibrium #3429. Clean, responsive card displaying an NFT artwork with ETH price, countdown timer, and creator attribution. Perfect for practicing CSS layout, hover effects, and responsive design.">
+  <meta name="keywords" content="NFT card, preview card, Equilibrium collection, ETH price, countdown timer, responsive card, CSS layout, frontend practice, HTML CSS project, Outfit font, gradient overlay, hover effect, blockchain UI">
+  <meta name="author" content="Thought-del">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- add CSS files -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <main class="container" aria-labelledby="nft-title">
+    <h1 id="nft-title" class="sr-only"></h1>
+    <div class="main-img" aria-label="NFT artwork of Equilibrium #3429, featuring a glowing cyan cube suspended in a dark, atmospheric environment. The cube emits vibrant light, creating a striking contrast against the shadowy background. This digital art piece captures a sense of mystery and balance, embodying the theme of equilibrium.">
+      <img src="images/image-equilibrium.jpg" alt="NFT artwork of Equilibrium #3429, featuring a glowing cyan cube suspended in a dark, atmospheric environment. The cube emits vibrant light, creating a striking contrast against the shadowy background. This digital art piece captures a sense of mystery and balance, embodying the theme of equilibrium.">
+
+      <div class="overlay">
+        <img src="images/icon-view.svg" alt="View icon">
+      </div>
+    </div>
+
+    <div class="nft-info">
+      <h2>Equilibrium #3429</h2>
+      <p>Our Equilibrium collection promotes balance and calm.</p>
+
+      <div class="nft-data">
+        <div class="nft-price">
+          <img src="images/icon-ethereum.svg" alt="Ethereum logo">
+          <span>0.041 ETH</span>
+        </div>
+
+        <div class="nft-time">
+          <img src="images/icon-clock.svg" alt="Clock icon">
+          <span>3 days left</span>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="nft-creator">
+      <img src="images/image-avatar.png" alt="Avatar of Jules Wyvern, the creator of the Equilibrium #3429 NFT. The avatar features a stylized portrait of Jules with a confident expression, wearing a futuristic outfit that reflects the digital art theme. The image is designed to convey creativity and innovation, highlighting Jules as a prominent figure in the NFT art community.">
+      <span id="highlighted">Creation of</span>
+      <span id="author-name">Jules Wyvern</span>
+    </div>
+  </main>
+</body>
+</html>
